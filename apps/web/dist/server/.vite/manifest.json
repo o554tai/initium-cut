@@ -1,0 +1,170 @@
+{
+  "../../node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2": {
+    "file": "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2": {
+    "file": "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2": {
+    "file": "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2": {
+    "file": "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2": {
+    "file": "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": {
+    "file": "assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2": {
+    "file": "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2"
+  },
+  "../../node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts": {
+    "file": "assets/start-BRont_2I.js",
+    "name": "start",
+    "src": "../../node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts",
+    "isDynamicEntry": true
+  },
+  "../../node_modules/@tanstack/start-server-core/dist/esm/empty-plugin-adapters.js": {
+    "file": "assets/empty-plugin-adapters-CykxgOdX.js",
+    "name": "empty-plugin-adapters",
+    "src": "../../node_modules/@tanstack/start-server-core/dist/esm/empty-plugin-adapters.js",
+    "isDynamicEntry": true
+  },
+  "/home/hermes/initium-cut/apps/web/src/styles.css": {
+    "file": "assets/styles-CeWbwObf.css",
+    "src": "/home/hermes/initium-cut/apps/web/src/styles.css"
+  },
+  "_atom-DWdN5STI.js": {
+    "file": "assets/atom-DWdN5STI.js",
+    "name": "atom",
+    "imports": [
+      "_react-dom-uea-fku9.js",
+      "_useStore-DEPQ8y02.js"
+    ]
+  },
+  "_card-D8VwkLpo.js": {
+    "file": "assets/card-D8VwkLpo.js",
+    "name": "card",
+    "imports": [
+      "_react-dom-uea-fku9.js",
+      "_utils-DCHHI28a.js"
+    ]
+  },
+  "_dist-CHfj9K9J.js": {
+    "file": "assets/dist-CHfj9K9J.js",
+    "name": "dist",
+    "imports": [
+      "_react-dom-uea-fku9.js",
+      "_utils-DCHHI28a.js"
+    ]
+  },
+  "_link-DXWY7g_d.js": {
+    "file": "assets/link-DXWY7g_d.js",
+    "name": "link",
+    "imports": [
+      "_react-dom-uea-fku9.js",
+      "_useStore-DEPQ8y02.js"
+    ]
+  },
+  "_react-dom-uea-fku9.js": {
+    "file": "assets/react-dom-uea-fku9.js",
+    "name": "react-dom"
+  },
+  "_useStore-DEPQ8y02.js": {
+    "file": "assets/useStore-DEPQ8y02.js",
+    "name": "useStore",
+    "imports": [
+      "_react-dom-uea-fku9.js"
+    ]
+  },
+  "_utils-DCHHI28a.js": {
+    "file": "assets/utils-DCHHI28a.js",
+    "name": "utils",
+    "imports": [
+      "_react-dom-uea-fku9.js"
+    ]
+  },
+  "src/router.tsx": {
+    "file": "assets/router-BtLYxxl5.js",
+    "name": "router",
+    "src": "src/router.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-dom-uea-fku9.js",
+      "_card-D8VwkLpo.js",
+      "_atom-DWdN5STI.js",
+      "_useStore-DEPQ8y02.js",
+      "_link-DXWY7g_d.js"
+    ],
+    "dynamicImports": [
+      "src/routes/calculator.tsx?tsr-split=component",
+      "src/routes/index.tsx?tsr-split=component"
+    ],
+    "assets": [
+      "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+      "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "assets/styles-CeWbwObf.css"
+    ]
+  },
+  "src/routes/calculator.tsx?tsr-split=component": {
+    "file": "assets/calculator-DHIUeUEU.js",
+    "name": "calculator",
+    "src": "src/routes/calculator.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-dom-uea-fku9.js",
+      "_card-D8VwkLpo.js",
+      "_utils-DCHHI28a.js",
+      "_dist-CHfj9K9J.js"
+    ]
+  },
+  "src/routes/index.tsx?tsr-split=component": {
+    "file": "assets/routes-CGZ2spCb.js",
+    "name": "routes",
+    "src": "src/routes/index.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-dom-uea-fku9.js",
+      "_utils-DCHHI28a.js",
+      "_dist-CHfj9K9J.js",
+      "_link-DXWY7g_d.js"
+    ]
+  },
+  "tanstack-start-manifest:v": {
+    "file": "assets/_tanstack-start-manifest_v-Cr9INt-F.js",
+    "name": "_tanstack-start-manifest_v",
+    "src": "tanstack-start-manifest:v",
+    "isDynamicEntry": true
+  },
+  "virtual:cloudflare/worker-entry": {
+    "file": "index.js",
+    "name": "index",
+    "src": "virtual:cloudflare/worker-entry",
+    "isEntry": true,
+    "imports": [
+      "_react-dom-uea-fku9.js",
+      "_atom-DWdN5STI.js",
+      "_useStore-DEPQ8y02.js"
+    ],
+    "dynamicImports": [
+      "tanstack-start-manifest:v",
+      "src/router.tsx",
+      "../../node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts",
+      "../../node_modules/@tanstack/start-server-core/dist/esm/empty-plugin-adapters.js"
+    ]
+  }
+}
